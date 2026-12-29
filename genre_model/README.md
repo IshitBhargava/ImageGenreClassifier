@@ -1,6 +1,6 @@
 # Genre Model
 
-This is the genre model, and classifies things like abstract, cityscape, etc (10 classes + unknown).
+This is the genre model, and classifies things like abstract, cityscape, etc (10 classes).
 
 It has been trained using Google's efficientnet-b0 model. It has not yet been fine tuned so the accuracy is a little low.
 
