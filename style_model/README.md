@@ -4,7 +4,7 @@ This is the style model to identify style of the painting, such as cubism, reali
 
 This has been trained with the efficientnet-b0 model from Google.
 
-This directory contains the trained model's .safetensors file and configuration.
+This directory contains the trained model's <code>.safetensors</code> file and configuration files.
 <hr>
 
 ## Performance
