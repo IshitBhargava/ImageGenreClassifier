@@ -18,9 +18,10 @@ The dataset is stored with a format known as .PARQUET which reduces the number o
 The command seems to store the data in <code>.cache</code> directory, from where you can copy the data onto the work directory of the project. It is not possible to attach the dataset here since it is extremely large.
 <hr>
 
-# AI Model
+# ML Model
 We have used the <code>efficientnet-b0</code> model from Google for the project. The model is available on <a href="https://huggingface.co/google/efficientnet-b0">Hugging Face</a>. 
-We have also added it here in the <code>efficientnet-b0</code> directory. In the future, we can try the higher models such as b1 or b2 for better performance, but they will require significantly more compute. 
+We have also added it here in the <code>efficientnet-b0</code> directory. In the future, we can try the higher models such as b1 or b2 for better performance, but they will require significantly more compute.
+This model is a CNN (Convolutional Neural Network) with approximately 5.3 million parameters in it.
 <hr>
 
 # Results
