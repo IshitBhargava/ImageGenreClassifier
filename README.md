@@ -20,6 +20,7 @@ The command seems to store the data in <code>.cache</code> directory, from where
 
 # AI Model
 We have used the <code>efficientnet-b0</code> model from Google for the project. The model is available on <a href="https://huggingface.co/google/efficientnet-b0">Hugging Face</a>. 
+We have also added it here in the <code>efficientnet-b0</code> directory. In the future, we can try the higher models such as b1 or b2 for better performance, but they will require significantly more compute. 
 <hr>
 
 # Results
@@ -31,6 +32,5 @@ The results have been shown in the directories' respective README files.
   <li>It needs quite a lot of compute</li>
   <li>It is not possible to achieve very high accuracies and this can result in wrong identification sometimes</li>
 </ol>
-
-
+<hr>
 
